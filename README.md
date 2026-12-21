@@ -1,7 +1,9 @@
 <div align="center">
   
-![Логотип SCP-Uncatalogued](docs/res/Icon_256.png)
-  
+<p align="center">
+  <img src="https://github.com/smoxeq27012026/SCP-Uncatalogued/blob/main/docs/res/Icon_256.png" alt="Icon" width="128" height="128">
+</p>
+
 # SCP: Uncatalogued
 
 **Многопользовательский игровой проект в сеттинге SCP**
@@ -21,7 +23,9 @@
 
 ---
 
-![Логотип SCP-Uncatalogued](docs/res/Screen.png)
+<p align="center">
+  <img src="https://github.com/smoxeq27012026/SCP-Uncatalogued/blob/main/docs/res/Screen.png" alt="Icon" width="128" height="128">
+</p>
 
 ## Об игре
 
