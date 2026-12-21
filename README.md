@@ -1,5 +1,7 @@
 <div align="center">
+  
 ![Логотип SCP-Uncatalogued](docs/res/Icon_256.png)
+  
 # SCP: Uncatalogued
 
 **Многопользовательский игровой проект в сеттинге SCP**
@@ -18,6 +20,8 @@
 </div>
 
 ---
+
+![Логотип SCP-Uncatalogued](docs/res/Screen.png)
 
 ## Об игре
 
