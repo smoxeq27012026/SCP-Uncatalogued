@@ -24,7 +24,7 @@
 ---
 
 <p align="center">
-  <img src="https://github.com/smoxeq27012026/SCP-Uncatalogued/blob/main/docs/res/Screen.png" alt="Icon" width="128" height="128">
+  <img src="https://github.com/smoxeq27012026/SCP-Uncatalogued/blob/main/docs/res/Screen.png" alt="Icon">
 </p>
 
 ## Об игре
